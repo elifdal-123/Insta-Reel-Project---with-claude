@@ -1,0 +1,254 @@
+# One entry = one Reel. Order here = posting order.
+# shots: 7 per recipe. see = what the still shows, do = the ONE action in the clip, say = narration + captions.
+- id: ethiopia-misir-wat
+  dish: Misir Wat
+  cuisine: Ethiopian
+  about: Berbere-spiced red lentil stew
+  serves: 4
+  minutes: 50
+  allergens: none in the listed ingredients (injera may contain gluten; check the label)
+  ingredients: [200 g split red lentils, 2 onions, 60 ml oil, 3 garlic cloves, 1 tbsp grated ginger, 2 tbsp berbere, 1 tbsp tomato paste, 750 ml water, salt, injera to serve]
+  steps: [Rinse the lentils until the water runs clear., Cook finely chopped onions gently for 15 minutes., "Add oil, garlic, ginger, berbere and tomato paste; cook 3 minutes.", Add lentils and water; simmer 25 minutes., Salt to taste and serve on injera.]
+  dishware: a dark heavy cast-iron pot
+  shots:
+    - {see: "raw split red lentils in a bowl, two red onions, garlic, ginger, a small dish of brick-red berbere spice and tomato paste on the counter", do: slow push-in over the ingredients, say: "Misir wat: a spiced red lentil stew from Ethiopia."}
+    - {see: "two hands holding a fine sieve of orange-red lentils under running water", do: water runs through the lentils while the sieve is gently shaken, say: "Start by rinsing split red lentils until the water runs clear."}
+    - {see: "finely chopped red onions softening in a dark cast-iron pot, wooden spoon resting in them", do: the wooden spoon slowly stirs the onions as steam rises, say: "Cook finely chopped onions low and slow, about fifteen minutes."}
+    - {see: "softened onions in the dark pot coated in deep red berbere paste with oil glistening", do: the wooden spoon folds the red spice paste through the onions, say: "Add oil, garlic, ginger, tomato paste, and plenty of berbere spice."}
+    - {see: "a hand tipping a bowl of rinsed red lentils into the pot of red onion paste", do: the lentils pour steadily into the pot, say: "Tip in the lentils, then pour over the water."}
+    - {see: "thick brick-red lentil stew bubbling in the dark pot", do: small bubbles break the surface and steam drifts, say: "Simmer for twenty-five minutes, until thick and soft."}
+    - {see: "thick red lentil stew spooned in the centre of a wide spongy injera flatbread on a round platter", do: slow orbit around the platter with light steam, say: "Season with salt, and serve it on injera."}
+- id: japan-oyakodon
+  dish: Oyakodon
+  cuisine: Japanese
+  about: Chicken and egg rice bowl
+  serves: 2
+  minutes: 25
+  allergens: "egg, soy, wheat (soy sauce), fish (dashi)"
+  ingredients: [300 g boneless chicken thigh, 1 onion, 4 eggs, 150 ml dashi, 2 tbsp soy sauce, 2 tbsp mirin, 1 tbsp sugar, 2 bowls cooked short-grain rice, 1 spring onion]
+  steps: ["Simmer dashi, soy sauce, mirin and sugar with sliced onion for 3 minutes.", Add bite-size chicken; simmer until it reaches 74 °C / 165 °F inside., "Pour in lightly beaten eggs, cover and cook until set.", Slide over hot rice and top with spring onion.]
+  dishware: a small shallow steel pan
+  shots:
+    - {see: "raw boneless chicken thigh on a board, brown eggs, a yellow onion, a spring onion, a jug of clear dashi and a small dish of soy sauce on the counter", do: slow push-in over the ingredients, say: "Oyakodon: a Japanese chicken and egg rice bowl."}
+    - {see: "one hand steadying half a peeled onion on a wooden board while the other holds a chef's knife resting in it, thin slices beside it", do: the knife makes one slow clean slice through the onion, say: "Slice an onion thinly, and cut chicken thigh into bite-size pieces."}
+    - {see: "sliced onions in amber broth in a small shallow steel pan", do: the broth gently bubbles around the onions, say: "Simmer the onion in dashi, soy sauce, mirin, and a little sugar."}
+    - {see: "bite-size chicken pieces and onions in amber broth in the shallow steel pan", do: the broth bubbles as chopsticks turn one piece of chicken, say: "Add the chicken, and simmer until it is fully cooked through."}
+    - {see: "a hand pouring lightly beaten egg from a small bowl over the chicken and onions in the pan", do: the egg streams in a thin ribbon across the pan, say: "Pour lightly beaten eggs evenly over the top."}
+    - {see: "golden set egg around chicken and onions in the shallow pan, a lid being held above it", do: the lid lifts away and steam rises, say: "Cover, and cook until the eggs are set."}
+    - {see: "a ceramic bowl of white rice topped with golden egg, chicken, onions and sliced spring onion", do: slow orbit around the bowl with light steam, say: "Slide it over hot rice, and finish with spring onion."}
+- id: mexico-tinga
+  dish: Tostadas de Tinga
+  cuisine: Mexican
+  about: Shredded chicken in chipotle tomato sauce on crisp tortillas
+  serves: 4
+  minutes: 45
+  allergens: "milk (cheese); check tortilla label for gluten"
+  ingredients: [500 g chicken breast, 1 large onion, 2 garlic cloves, 5 ripe tomatoes, 2 chipotles in adobo, 1 tsp dried oregano, 1 tbsp oil, 8 corn tostadas, crumbled queso fresco, 1 avocado]
+  steps: ["Poach chicken in salted water until 74 °C / 165 °F inside, then shred.", "Blend tomatoes, chipotle, garlic and oregano.", Soften sliced onion in oil; add the sauce and simmer 10 minutes., Stir in the chicken for 5 minutes., "Pile on tostadas with cheese and avocado."]
+  dishware: a wide black skillet
+  shots:
+    - {see: "raw chicken breasts on a tray, ripe red tomatoes, a white onion, garlic, a small dish of chipotles in adobo, an avocado and corn tostadas on the counter", do: slow push-in over the ingredients, say: "Tinga: smoky shredded chicken tostadas from Mexico."}
+    - {see: "poached chicken breast on a wooden board with two forks pulling it into shreds", do: the two forks slowly pull the chicken apart, say: "Poach the chicken until cooked through, then shred it with two forks."}
+    - {see: "a glass blender jug full of smooth red-orange tomato chipotle sauce", do: the sauce swirls inside the closed blender, say: "Blend tomatoes, chipotle, garlic, and oregano into a sauce."}
+    - {see: "sliced white onions softening in a wide black skillet", do: a wooden spoon slowly turns the glossy onions, say: "Soften sliced onion in a little oil."}
+    - {see: "red-orange sauce being poured from a jug over onions in the black skillet", do: the sauce pours in and spreads across the skillet, say: "Pour in the sauce, and simmer for ten minutes."}
+    - {see: "shredded chicken coated in red-orange sauce with onions in the black skillet", do: a wooden spoon folds the chicken through the sauce, say: "Stir through the chicken for five more minutes."}
+    - {see: "crisp corn tostadas piled with saucy red shredded chicken, crumbled white cheese and avocado slices on a plate", do: slow orbit around the plate, say: "Pile it onto crisp tostadas with fresh cheese and avocado."}
+- id: italy-cacio-e-pepe
+  dish: Cacio e Pepe
+  cuisine: Italian
+  about: Roman pasta with pecorino and black pepper
+  serves: 2
+  minutes: 20
+  allergens: "wheat, milk"
+  ingredients: [200 g spaghetti, 100 g finely grated Pecorino Romano, 2 tsp black peppercorns, salt]
+  steps: [Toast and coarsely crush the peppercorns., Boil spaghetti in lightly salted water; save a cup of the water., "Off the heat, mix pecorino with a little warm pasta water to a smooth paste.", "Toss pasta, pepper and paste off the heat, loosening with pasta water."]
+  dishware: a wide light-steel pan
+  shots:
+    - {see: "a bundle of dry spaghetti, a wedge of pale Pecorino Romano, a small dish of black peppercorns and salt on the counter", do: slow push-in over the ingredients, say: "Cacio e pepe: a Roman pasta built on just cheese and pepper."}
+    - {see: "whole black peppercorns in a dry wide light-steel pan", do: the peppercorns roll gently as the pan tilts, say: "Toast black peppercorns in a dry pan, then crush them coarsely."}
+    - {see: "one hand holding a wedge of pecorino against a fine grater above a bowl of fluffy grated cheese", do: the wedge moves slowly down the grater and cheese falls, say: "Grate the pecorino as finely as you can."}
+    - {see: "spaghetti submerged in a pot of boiling water", do: the water bubbles vigorously around the spaghetti, say: "Boil the spaghetti, and save a cup of the starchy water."}
+    - {see: "a bowl of thick smooth pale cheese paste with a whisk in it", do: the whisk slowly stirs the smooth paste, say: "Mix the cheese with a splash of warm pasta water into a paste."}
+    - {see: "glossy spaghetti coated in creamy pale sauce and cracked black pepper in the wide steel pan, held by tongs", do: the tongs lift and turn the spaghetti, say: "Off the heat, toss the pasta with the pepper and cheese paste."}
+    - {see: "a neat twirled nest of creamy spaghetti with cracked black pepper and grated pecorino on a white plate", do: slow orbit around the plate, say: "Twirl it up, and finish with more pecorino and pepper."}
+- id: india-chana-masala
+  dish: Chana Masala
+  cuisine: Indian
+  about: Chickpeas in spiced tomato gravy
+  serves: 4
+  minutes: 40
+  allergens: none in the listed ingredients
+  ingredients: [2 cans chickpeas (400 g each), 1 onion, 3 garlic cloves, 1 tbsp grated ginger, 1 green chilli, 400 g chopped tomatoes, 1 tsp cumin seeds, 2 tsp ground coriander, 1 tsp turmeric, 1 tsp garam masala, 2 tbsp oil, coriander leaves]
+  steps: [Sizzle cumin seeds in hot oil for 30 seconds., Fry chopped onion until golden., "Add garlic, ginger, chilli and ground spices; cook 1 minute.", "Add tomatoes and cook down 10 minutes.", "Add drained chickpeas and a splash of water; simmer 15 minutes.", Finish with garam masala and coriander.]
+  dishware: a wide brushed-steel karahi pan
+  shots:
+    - {see: "a bowl of drained chickpeas, a red onion, tomatoes, ginger, garlic, a green chilli and small dishes of turmeric, coriander and cumin on the counter", do: slow push-in over the ingredients, say: "Chana masala: spiced chickpeas from northern India."}
+    - {see: "cumin seeds sizzling in shimmering oil in a wide brushed-steel karahi pan", do: tiny bubbles fizz around the cumin seeds, say: "Sizzle cumin seeds in hot oil for thirty seconds."}
+    - {see: "golden brown chopped onions frying in the steel karahi", do: a wooden spoon slowly stirs the golden onions, say: "Fry chopped onion until it turns golden brown."}
+    - {see: "golden onions with bright yellow turmeric and ground spices freshly added in the karahi", do: the wooden spoon folds the yellow spices through the onions, say: "Add garlic, ginger, chilli, coriander, and turmeric."}
+    - {see: "thick orange-red tomato masala bubbling in the karahi", do: the thick sauce bubbles slowly, say: "Cook the tomatoes down to a thick masala, about ten minutes."}
+    - {see: "a hand tipping a bowl of chickpeas into orange-red masala in the karahi", do: the chickpeas tumble into the sauce, say: "Add the chickpeas and a splash of water. Simmer fifteen minutes."}
+    - {see: "a bowl of chickpeas in thick orange-red gravy topped with fresh coriander leaves", do: slow orbit around the bowl with light steam, say: "Finish with garam masala and fresh coriander."}
+- id: greece-spanakorizo
+  dish: Spanakorizo
+  cuisine: Greek
+  about: Lemony spinach rice
+  serves: 4
+  minutes: 35
+  allergens: milk (feta)
+  ingredients: [500 g fresh spinach, 150 g medium-grain rice, 1 onion, 4 spring onions, 60 ml olive oil, 1 lemon, small bunch dill, 400 ml water, 100 g feta, salt and pepper]
+  steps: [Soften onion and spring onion in olive oil., Wilt the washed spinach in batches., "Add rice, water and salt; cover and simmer 18 minutes.", Stir in lemon juice and dill; top with feta.]
+  dishware: a wide cream enamel pot
+  shots:
+    - {see: "a big pile of fresh spinach leaves, a bowl of white rice, a yellow onion, spring onions, dill, a lemon, a block of feta and a bottle of olive oil on the counter", do: slow push-in over the ingredients, say: "Spanakorizo: lemony spinach rice from Greece."}
+    - {see: "chopped onion and spring onion softening in olive oil in a wide cream enamel pot", do: a wooden spoon slowly stirs the onions, say: "Soften onion and spring onion in plenty of olive oil."}
+    - {see: "two hands lowering a big handful of fresh spinach into the cream enamel pot", do: the hands release the spinach and it settles in the pot, say: "Add washed spinach by the handful, and let it wilt down."}
+    - {see: "a hand pouring white rice from a bowl onto dark green wilted spinach in the pot", do: the rice pours in a steady stream, say: "Tip in the rice, then add water and salt."}
+    - {see: "green spinach and rice gently simmering in the cream enamel pot", do: small bubbles rise between the rice and spinach, say: "Cover, and simmer until the rice is tender, about eighteen minutes."}
+    - {see: "a hand squeezing half a lemon over spinach rice in the pot", do: the hand squeezes and lemon juice drips onto the rice, say: "Squeeze in fresh lemon juice, and stir through chopped dill."}
+    - {see: "a shallow bowl of green spinach rice topped with crumbled white feta, dill and a lemon wedge", do: slow orbit around the bowl, say: "Serve it warm, with crumbled feta on top."}
+- id: thailand-pad-kra-pao
+  dish: Pad Kra Pao
+  cuisine: Thai
+  about: Holy basil stir-fry with pork
+  serves: 2
+  minutes: 15
+  allergens: "soy, wheat (soy sauce), fish (fish sauce), shellfish (oyster sauce), egg"
+  ingredients: [300 g minced pork, 5 garlic cloves, 3 Thai chillies, 1 tbsp oyster sauce, 1 tbsp soy sauce, 1 tsp fish sauce, 1 tsp sugar, 1 large handful holy basil, 2 eggs, 2 tbsp oil, 2 bowls cooked jasmine rice]
+  steps: [Pound garlic and chillies to a rough paste., Fry the paste in hot oil for 20 seconds., "Add pork and stir-fry until no pink remains (71 °C / 160 °F).", "Add oyster sauce, soy sauce, fish sauce and sugar.", "Off the heat, stir in basil.", Serve with rice and a fully cooked fried egg.]
+  dishware: a dark carbon-steel wok
+  shots:
+    - {see: "raw minced pork in a bowl, garlic cloves, red Thai chillies, a big bunch of holy basil, two eggs and small dishes of dark sauces on the counter", do: slow push-in over the ingredients, say: "Pad kra pao: Thai basil pork, made in minutes."}
+    - {see: "garlic cloves and red chillies in a stone mortar with a pestle resting on them", do: the pestle presses down slowly and crushes the garlic and chillies, say: "Pound garlic and Thai chillies into a rough paste."}
+    - {see: "chopped garlic and red chillies sizzling in oil in a dark carbon-steel wok", do: the garlic and chillies sizzle in the oil, say: "Fry the paste in hot oil for just twenty seconds."}
+    - {see: "minced pork browning in crumbles in the dark wok with a metal spatula", do: the metal spatula turns the browning pork, say: "Add minced pork, and stir-fry until no pink remains."}
+    - {see: "a hand pouring dark glossy sauce from a small dish over the browned pork in the wok", do: the sauce streams over the pork, say: "Season with oyster sauce, soy sauce, fish sauce, and a little sugar."}
+    - {see: "a pile of fresh green holy basil leaves on top of glossy browned pork in the wok", do: the spatula folds the basil in and the leaves begin to wilt, say: "Turn off the heat, and fold in a big handful of holy basil."}
+    - {see: "a plate of jasmine rice with glossy basil pork and a crisp-edged fried egg with a firm yolk", do: slow orbit around the plate with light steam, say: "Serve it over jasmine rice with a fried egg."}
+- id: morocco-carrot-tagine
+  dish: Chickpea and Carrot Tagine
+  cuisine: Moroccan
+  about: Gently spiced vegetable tagine with apricots
+  serves: 4
+  minutes: 50
+  allergens: "tree nuts (almonds), wheat (couscous)"
+  ingredients: [5 carrots, 1 can chickpeas (400 g), 1 onion, 2 garlic cloves, 100 g dried apricots, 400 g chopped tomatoes, 2 tsp ras el hanout, 1 tsp cinnamon, 2 tbsp olive oil, 250 ml water, toasted almonds, couscous to serve]
+  steps: [Soften sliced onion in olive oil., "Add garlic, ras el hanout and cinnamon; stir 1 minute.", "Add carrots, tomatoes and water; cover and simmer 20 minutes.", Add chickpeas and apricots; simmer 15 minutes., Serve on couscous with almonds.]
+  dishware: a terracotta tagine base
+  shots:
+    - {see: "whole carrots, a bowl of chickpeas, dried apricots, an onion, garlic, whole almonds and small dishes of golden spice and cinnamon on the counter", do: slow push-in over the ingredients, say: "A Moroccan-style tagine with carrots, chickpeas, and apricots."}
+    - {see: "one hand steadying a peeled carrot on a wooden board, the other holding a chef's knife resting on it, thick carrot rounds beside it", do: the knife makes one slow clean cut through the carrot, say: "Cut the carrots into thick rounds."}
+    - {see: "sliced onions softening in olive oil in a terracotta tagine base", do: a wooden spoon slowly stirs the onions, say: "Soften sliced onion in olive oil."}
+    - {see: "softened onions coated in golden-brown spices in the terracotta tagine base", do: the wooden spoon stirs the spices through the onions, say: "Stir in garlic, ras el hanout, and cinnamon."}
+    - {see: "carrot rounds simmering in tomato sauce in the terracotta tagine base", do: the sauce bubbles gently around the carrots, say: "Add carrots, tomatoes, and water. Cover, and simmer twenty minutes."}
+    - {see: "a hand scattering dried apricots over chickpeas and carrots in tomato sauce in the tagine", do: the apricots drop from the hand into the sauce, say: "Add chickpeas and dried apricots for fifteen more minutes."}
+    - {see: "couscous topped with carrots, chickpeas and apricots in sauce, scattered with toasted almonds, on a patterned plate", do: slow orbit around the plate with light steam, say: "Spoon it over couscous, and scatter with toasted almonds."}
+- id: korea-kimchi-jeon
+  dish: Kimchijeon
+  cuisine: Korean
+  about: Crisp kimchi pancake
+  serves: 2
+  minutes: 20
+  allergens: "wheat, soy; kimchi often contains fish or shellfish"
+  ingredients: [250 g ripe kimchi, 120 g plain flour, 150 ml cold water, 2 tbsp kimchi juice, 2 spring onions, 3 tbsp oil, "1 tbsp soy sauce and 1 tbsp rice vinegar, to dip"]
+  steps: ["Mix chopped kimchi, flour, cold water, kimchi juice and spring onion.", Spread thinly in a hot oiled pan., "Fry 4 minutes until crisp, flip, and fry 3 to 4 minutes more.", Cut and serve with soy-vinegar dip.]
+  dishware: a black flat frying pan
+  shots:
+    - {see: "a bowl of red kimchi, a bowl of white flour, spring onions, a jug of water and a bottle of oil on the counter", do: slow push-in over the ingredients, say: "Kimchijeon: a crisp kimchi pancake from Korea."}
+    - {see: "one hand steadying red kimchi on a board, the other holding a chef's knife resting in it, chopped pieces beside it", do: the knife makes one slow clean cut through the kimchi, say: "Chop well-fermented kimchi into small pieces."}
+    - {see: "a mixing bowl of thick orange batter with kimchi pieces and spring onion, a spoon standing in it", do: the spoon slowly folds the batter, say: "Mix it with flour, cold water, kimchi juice, and spring onion."}
+    - {see: "a thin round layer of orange kimchi batter in a black flat frying pan with oil at the edges", do: the back of a spoon spreads the batter outward, say: "Spread it thinly in a hot, well-oiled pan."}
+    - {see: "orange kimchi pancake with sizzling browned edges in the black pan", do: oil sizzles around the crisping edges, say: "Fry for four minutes, until the edges are crisp."}
+    - {see: "a kimchi pancake browned side up in the black pan with a wide spatula underneath its edge", do: the spatula presses the pancake gently as it sizzles, say: "Flip it, press down, and crisp the other side."}
+    - {see: "a crisp orange kimchi pancake cut into squares on a dark plate beside a small dish of soy dipping sauce", do: slow orbit around the plate, say: "Cut it into squares, and serve with a soy and vinegar dip."}
+- id: france-ratatouille
+  dish: Ratatouille
+  cuisine: French
+  about: Provençal vegetable stew
+  serves: 4
+  minutes: 60
+  allergens: none in the listed ingredients
+  ingredients: [1 large aubergine, 2 courgettes, 2 red peppers, 1 onion, 3 garlic cloves, 500 g ripe tomatoes, 80 ml olive oil, 2 thyme sprigs, basil, salt and pepper]
+  steps: ["Fry cubed aubergine, courgette and pepper separately in olive oil until golden.", Soften onion and garlic in the same pot., Add chopped tomatoes and thyme; simmer 10 minutes., "Return the vegetables and simmer gently 20 minutes.", Finish with basil.]
+  dishware: a wide deep-blue enamel casserole
+  shots:
+    - {see: "a glossy aubergine, two courgettes, red peppers, ripe tomatoes, an onion, garlic, thyme and basil on the counter", do: slow push-in over the ingredients, say: "Ratatouille: a vegetable stew from the south of France."}
+    - {see: "one hand steadying a courgette on a wooden board, the other holding a chef's knife resting on it, cubes of courgette beside it", do: the knife makes one slow clean cut through the courgette, say: "Cut the vegetables into even, chunky cubes."}
+    - {see: "golden browned aubergine cubes in olive oil in a wide deep-blue enamel casserole", do: a wooden spoon slowly turns the golden cubes, say: "Brown the aubergine, courgette, and pepper in separate batches."}
+    - {see: "softened onions and garlic in the deep-blue casserole", do: the wooden spoon slowly stirs the onions, say: "In the same pot, soften onion and garlic."}
+    - {see: "chopped tomatoes and thyme sprigs bubbling in the deep-blue casserole", do: the tomatoes bubble gently, say: "Add ripe tomatoes and thyme, and simmer for ten minutes."}
+    - {see: "chunky aubergine, courgette and red pepper folded into tomato sauce in the deep-blue casserole", do: the wooden spoon folds the vegetables through the sauce, say: "Return the vegetables, and cook gently for twenty minutes."}
+    - {see: "a rustic bowl of chunky ratatouille topped with fresh basil leaves", do: slow orbit around the bowl with light steam, say: "Tear over fresh basil, and serve it warm or cold."}
+- id: peru-lomo-saltado
+  dish: Lomo Saltado
+  cuisine: Peruvian
+  about: Stir-fried beef with tomatoes and fries
+  serves: 2
+  minutes: 30
+  allergens: "soy, wheat (soy sauce)"
+  ingredients: [350 g beef sirloin, 1 red onion, 2 tomatoes, 1 yellow chilli (ají amarillo if available), 2 garlic cloves, 2 tbsp soy sauce, 1 tbsp red wine vinegar, 2 tbsp oil, 250 g cooked fries, coriander, 2 bowls cooked rice]
+  steps: ["Slice beef into strips; pat dry and season.", Sear in a very hot wok in batches; set aside., Stir-fry onion wedges and chilli 1 minute., "Add garlic, tomatoes, soy sauce and vinegar.", "Return the beef; cook until steaming hot, then toss with fries.", Serve with rice and coriander.]
+  dishware: a large black steel wok
+  shots:
+    - {see: "a raw beef sirloin steak, a red onion, tomatoes, a yellow chilli, garlic, potatoes and coriander on the counter", do: slow push-in over the ingredients, say: "Lomo saltado: a beef stir-fry from Peru."}
+    - {see: "one hand steadying raw beef on a wooden board, the other holding a chef's knife resting on it, even strips beside it", do: the knife makes one slow clean slice through the beef, say: "Slice the beef into strips, then pat dry and season."}
+    - {see: "beef strips searing with browned edges in a large black steel wok", do: the beef sizzles and smoke curls up, say: "Sear it in batches in a very hot wok, then set aside."}
+    - {see: "thick red onion wedges and yellow chilli strips in the black wok", do: a metal spatula turns the onions, say: "Stir-fry thick onion wedges and yellow chilli for a minute."}
+    - {see: "tomato wedges and red onions in dark glossy sauce in the black wok", do: the sauce bubbles around the tomatoes, say: "Add garlic, tomatoes, soy sauce, and red wine vinegar."}
+    - {see: "browned beef strips, tomatoes, onions and golden fries together in the black wok", do: the metal spatula folds the fries through the beef, say: "Return the beef, heat it through, and toss in the fries."}
+    - {see: "a plate of beef strips, tomatoes, onions and golden fries beside a dome of white rice, topped with coriander", do: slow orbit around the plate with light steam, say: "Serve with white rice and fresh coriander."}
+- id: turkey-menemen
+  dish: Menemen
+  cuisine: Turkish
+  about: Eggs softly cooked with tomato and pepper
+  serves: 2
+  minutes: 20
+  allergens: "egg, milk (butter), wheat (bread)"
+  ingredients: [4 eggs, 3 ripe tomatoes, 2 green peppers (sivri or similar), 1 tbsp butter, 1 tbsp olive oil, 1 tsp pul biber (Aleppo pepper), salt, bread to serve]
+  steps: [Soften chopped peppers in butter and olive oil., Add grated tomatoes; cook 8 minutes until thick., "Add eggs and stir gently until set (71 °C / 160 °F).", Finish with pul biber and eat with bread.]
+  dishware: a small two-handled copper pan
+  shots:
+    - {see: "brown eggs, ripe red tomatoes, long green peppers, a small dish of red pepper flakes, butter and a loaf of crusty bread on the counter", do: slow push-in over the ingredients, say: "Menemen: a Turkish breakfast of eggs, tomato, and pepper."}
+    - {see: "chopped green peppers softening in melted butter in a small two-handled copper pan", do: a wooden spoon slowly stirs the peppers, say: "Soften chopped green peppers in butter and olive oil."}
+    - {see: "one hand rubbing half a tomato on a box grater over a bowl of red pulp", do: the tomato half slides slowly down the grater, say: "Grate ripe tomatoes, and leave the skins behind."}
+    - {see: "thick red tomato sauce with green peppers bubbling in the copper pan", do: the sauce bubbles gently, say: "Cook the tomatoes down for eight minutes, until thick."}
+    - {see: "four whole eggs just cracked into the tomato and pepper sauce in the copper pan", do: the egg whites slowly turn opaque at the edges, say: "Crack the eggs straight into the pan."}
+    - {see: "soft scrambled eggs streaked with red tomato and green pepper in the copper pan", do: the wooden spoon gently folds the eggs, say: "Stir gently, until the eggs are just set."}
+    - {see: "the copper pan of menemen sprinkled with red pepper flakes beside torn crusty bread", do: slow orbit around the pan with light steam, say: "Sprinkle with pul biber, and scoop it up with bread."}
+- id: vietnam-goi-cuon
+  dish: Gỏi Cuốn
+  cuisine: Vietnamese
+  about: Fresh shrimp summer rolls
+  serves: 4
+  minutes: 30
+  allergens: "shellfish (shrimp), peanuts, soy; check hoisin label for wheat"
+  ingredients: [8 rice paper sheets, 16 cooked peeled shrimp, 100 g rice vermicelli, 8 lettuce leaves, 1 carrot, 1 cucumber, mint and coriander, 4 tbsp hoisin sauce, 2 tbsp peanut butter, warm water]
+  steps: ["Cook vermicelli, rinse cold and drain.", Cut carrot and cucumber into thin sticks., Dip rice paper in warm water for a few seconds., "Fill with lettuce, noodles, vegetables, herbs and cooked shrimp; roll up tightly.", "Whisk hoisin, peanut butter and a little warm water to dip."]
+  dishware: a round wooden board
+  shots:
+    - {see: "a stack of translucent rice paper sheets, pink cooked shrimp, white rice vermicelli, lettuce, a carrot, a cucumber, mint and coriander on the counter", do: slow push-in over the ingredients, say: "Gỏi cuốn: fresh summer rolls from Vietnam."}
+    - {see: "white rice vermicelli in a colander under running cold water", do: water runs over the noodles, say: "Cook the rice noodles, then rinse them in cold water."}
+    - {see: "one hand steadying a carrot on a board, the other holding a chef's knife resting on it, thin carrot sticks beside it", do: the knife makes one slow clean cut, say: "Cut carrot and cucumber into thin sticks."}
+    - {see: "two hands lowering a round translucent rice paper sheet into a shallow dish of water", do: the sheet slides slowly through the water, say: "Dip the rice paper in warm water for a few seconds."}
+    - {see: "a softened rice paper on a round wooden board with lettuce, noodles, carrot, herbs and three pink shrimp lined up in the centre", do: slow top-down push-in on the filling, say: "Layer lettuce, noodles, vegetables, herbs, and cooked shrimp."}
+    - {see: "two hands rolling a filled translucent rice paper into a tight cylinder on the wooden board", do: the hands roll it forward slowly by one turn, say: "Fold in the sides, and roll it up tightly."}
+    - {see: "translucent summer rolls showing pink shrimp and green herbs on a plate beside a small bowl of brown peanut sauce", do: slow orbit around the plate, say: "Serve with hoisin peanut dipping sauce."}
+- id: jamaica-rice-and-peas
+  dish: Rice and Peas
+  cuisine: Jamaican
+  about: Coconut rice with kidney beans and thyme
+  serves: 6
+  minutes: 40
+  allergens: coconut
+  ingredients: [300 g long-grain rice, 1 can kidney beans (400 g), 400 ml coconut milk, 250 ml water, 3 spring onions, 2 garlic cloves, 4 thyme sprigs, 1 whole Scotch bonnet, 1 tsp ground allspice, 1 tsp salt]
+  steps: [Rinse the rice until the water runs clear., "Bring coconut milk, water, drained beans, garlic, spring onion, thyme, allspice and salt to a simmer.", "Add rice and a whole Scotch bonnet; cover and cook on low 20 minutes.", Rest 10 minutes; remove chilli and thyme; fluff.]
+  dishware: a heavy silver aluminium pot
+  shots:
+    - {see: "a bowl of long-grain rice, a bowl of red kidney beans, a halved coconut, spring onions, garlic, thyme and one red Scotch bonnet pepper on the counter", do: slow push-in over the ingredients, say: "Rice and peas: a Sunday classic from Jamaica."}
+    - {see: "a hand swirling white rice in a bowl of cloudy water", do: the hand slowly swirls the rice in the water, say: "Rinse the rice until the water runs clear."}
+    - {see: "a hand pouring white coconut milk from a jug into a heavy silver aluminium pot of kidney beans", do: the coconut milk pours in a steady stream, say: "Pour coconut milk and water over the kidney beans."}
+    - {see: "pinkish coconut broth with kidney beans, spring onion and thyme sprigs simmering in the silver pot", do: the broth bubbles gently around the thyme, say: "Add garlic, spring onion, thyme, and allspice. Bring to a simmer."}
+    - {see: "rice just below the surface of the coconut broth in the silver pot with one whole red Scotch bonnet pepper on top", do: small bubbles rise around the pepper, say: "Stir in the rice, and rest a whole Scotch bonnet on top."}
+    - {see: "fluffy pinkish rice with kidney beans in the silver pot, a fork resting in it", do: the fork slowly fluffs the rice as steam rises, say: "Cover, cook on low for twenty minutes, then rest and fluff."}
+    - {see: "a bowl of fluffy pinkish rice with red kidney beans and a thyme sprig on top", do: slow orbit around the bowl with light steam, say: "Lift out the chilli and thyme, and serve."}

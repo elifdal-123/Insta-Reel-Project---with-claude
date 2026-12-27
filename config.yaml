@@ -1,0 +1,45 @@
+page:
+  timezone: Europe/Berlin        # decides what counts as "today"
+  require_approval: true         # true = nothing is posted until you approve the finished video
+  buffer: 2                      # how many finished Reels to keep waiting
+  hashtags: [internationalrecipes, aicooking, aigenerated]   # plus two per recipe
+
+length:                          # seconds
+  min: 30
+  max: 45
+
+voice:
+  name: af_heart
+  speed: 1.0
+  # Spoken differently from how it is written. Only affects the voice, not the captions.
+  say_as:
+    Misir wat: mee-seer wot
+    injera: in-jeer-ah
+    Oyakodon: oh-yah-koh-dohn
+    dashi: dah-shee
+    Tinga: teen-gah
+    Cacio e pepe: catch-oh eh peh-peh
+    Spanakorizo: spah-nah-koh-ree-zoh
+    Pad kra pao: pahd krah pow
+    ras el hanout: rahss el hah-noot
+    Kimchijeon: kimchee-jun
+    Gỏi cuốn: goy koon
+    Menemen: meh-neh-men
+    pul biber: pool bee-bear
+
+video:
+  still_model: fal-ai/nano-banana-2            # draws the first still
+  still_edit_model: fal-ai/nano-banana-2/edit  # draws the others, using earlier stills as reference
+  clip_model: fal-ai/kling-video/v3/pro/image-to-video
+  native_audio: false            # true adds kitchen sounds from the video tool (costs more)
+  # USD, from fal.ai's pages in December 2026. Check them before you top up.
+  price_still: 0.08
+  price_second: 0.112
+  price_second_with_audio: 0.168
+
+budget:                          # USD; the pipeline refuses to spend above these
+  max_per_reel: 7.00
+  max_per_month: 180.00
+
+instagram:
+  api_version: v25.0

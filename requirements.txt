@@ -1,0 +1,7 @@
+fal-client>=1.1,<2
+kokoro-onnx>=0.7,<0.8
+soundfile>=0.13
+PyYAML>=6
+requests>=2.32
+Pillow>=11
+pytest>=8
