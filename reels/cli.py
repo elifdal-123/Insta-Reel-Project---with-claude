@@ -68,9 +68,9 @@ def make(cfg, recipe_id=None, redo=()):
     old = next((e for e in ledger if e["recipe"] == recipe["id"]), None)
     if old and old["status"] in ("publishing", "published"):
         raise Stop(f"{recipe['dish']} has already been posted.")
-    if old and not redo:
-        raise Stop(f"{recipe['dish']} is already made. Use --redo with shot numbers to change shots.")
     fal = video.Fal(WORK / recipe["id"], cfg)
+    if old and not redo and fal.complete():  # an interrupted redo may carry on
+        raise Stop(f"{recipe['dish']} is already made. Use --redo with shot numbers to change shots.")
     out = _build(recipe, cfg, fal, redo)
     entry = {"recipe": recipe["id"], "made": today(cfg), "cost": fal.jobs["spent"],
              "status": "draft" if cfg["page"]["require_approval"] else "approved",

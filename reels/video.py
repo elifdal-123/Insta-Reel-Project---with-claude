@@ -34,7 +34,10 @@ def still_prompt(recipe, n):
         text += (
             " The reference images show earlier moments of the same cooking session. Keep the same "
             f"kitchen, light, colours, ingredients and hands. Main cookware: {recipe['dishware']}. "
-            "Compose a new picture of this scene; do not copy the reference layout."
+            "Compose a new picture of this scene; do not copy the reference layout. "
+            "If food is cooking here, the pot or pan stands on the black glass induction hob, whose "
+            "edge and cooking-zone rings are clearly visible around its base, even if the reference "
+            "images show no hob or show the pot on wood."
         )
     return text
 
@@ -74,6 +77,9 @@ class Fal:
             self.jobs.pop(f"clip{n}", None)
             (self.folder / f"clip{n}.mp4").unlink(missing_ok=True)
         self._save()
+
+    def complete(self):
+        return all(f"clip{n}" in self.jobs for n in range(1, 8))
 
     def missing_cost(self, lengths):
         stills, clips = estimate(lengths, self.cfg)

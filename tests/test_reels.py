@@ -85,7 +85,9 @@ def test_paid_requests_happen_once_and_redo_only_repeats_named_shots(fal):
     assert fal.fal.sent[7][1]["duration"] == "5"
     fal.clips(r, lengths)
     assert len(fal.fal.sent) == 14
+    assert fal.complete()
     fal.forget([3])
+    assert not fal.complete()
     fal.clips(r, lengths)
     assert len(fal.fal.sent) == 16
 
