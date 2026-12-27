@@ -12,7 +12,9 @@ KITCHEN = (
     "Photorealistic vertical food photography, close-up, 50mm lens, shallow depth of field, "
     "soft daylight from a window on the left, pale oak countertop, blurred white tiled wall. "
     "Natural food texture and colour, realistic portions. "
-    "If hands are visible they belong to one adult in plain grey linen sleeves, with natural "
+    "A flat black induction hob is set into the countertop; any pot or pan that is cooking stands "
+    "on it, never on bare wood. "
+    "Show hands only when the scene mentions hands or someone holding a tool. They belong to one adult in plain grey linen sleeves, with natural "
     "anatomy and five fingers each. No face, no text, no logos, no packaging, no watermark."
 )
 MOTION = (

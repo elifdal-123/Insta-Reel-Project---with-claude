@@ -1,0 +1,73 @@
+{
+  "spent": 4.368,
+  "still1": {
+    "model": "fal-ai/nano-banana-2",
+    "id": "01a2b998-bc8f-7771-90be-fa4c9749fbff",
+    "url": "https://v3b.fal.media/files/b/0ab827f5/e5HWi-H-iyH1mOKfXfzr__c3c3f044daeb4f4ebfbd6c98b3325f48.png"
+  },
+  "still2": {
+    "model": "fal-ai/nano-banana-2/edit",
+    "id": "01a2b998-eb9a-7563-a47d-4a7b1b27da2c",
+    "url": "https://v3b.fal.media/files/b/0ab827f6/sVDm5ZpEP-GvW-dfXn3Cs_d7de8d5cf4444d9b83c5b73a09a6005e.png"
+  },
+  "still3": {
+    "model": "fal-ai/nano-banana-2/edit",
+    "id": "01a2b999-1548-7272-b66b-cb001c65f02e",
+    "url": "https://v3b.fal.media/files/b/0ab827f7/LEhv8k0xtOl4n7kpY99lU_7429f2eff5bb40308030f06ce2b32d57.png"
+  },
+  "still4": {
+    "model": "fal-ai/nano-banana-2/edit",
+    "id": "01a2b999-43f5-7470-b216-a714059a82a6",
+    "url": "https://v3b.fal.media/files/b/0ab827f9/MZgYFUWo5wcshredqTkfb_da892cb464104a9c988e3268d2ca3bdc.png"
+  },
+  "still5": {
+    "model": "fal-ai/nano-banana-2/edit",
+    "id": "01a2b999-7e55-7752-91cc-75a830dc2e9d",
+    "url": "https://v3b.fal.media/files/b/0ab827fb/g_bKvFKoP0EoryfE9X19J_cdcae1f162294bb38700df75826751d2.png"
+  },
+  "still6": {
+    "model": "fal-ai/nano-banana-2/edit",
+    "id": "01a2b999-c213-7550-9b6b-248c7ee9033f",
+    "url": "https://v3b.fal.media/files/b/0ab827fc/7dsPg8rFC-x2zqrfgAs6d_9b1f972644eb4dd0bb048b3fa0fef308.png"
+  },
+  "still7": {
+    "model": "fal-ai/nano-banana-2/edit",
+    "id": "01a2b999-f04a-7873-85cb-a5d59b339805",
+    "url": "https://v3b.fal.media/files/b/0ab827fd/_yMHRKkb-d3U9kdnai5I-_5b4110058d1d455ca4c284f34f06eae9.png"
+  },
+  "clip1": {
+    "model": "fal-ai/kling-video/v3/pro/image-to-video",
+    "id": "01a2b99a-2df2-7550-96ae-c18075c6eb51",
+    "url": "https://v3b.fal.media/files/b/0ab82809/WnSRBpa2KJj5alNqqgz6B_output.mp4"
+  },
+  "clip2": {
+    "model": "fal-ai/kling-video/v3/pro/image-to-video",
+    "id": "01a2b99a-2e6a-7d71-a61c-36ea651332cc",
+    "url": "https://v3b.fal.media/files/b/0ab82808/HFpu-z1qngYu8DD3R-9t4_output.mp4"
+  },
+  "clip3": {
+    "model": "fal-ai/kling-video/v3/pro/image-to-video",
+    "id": "01a2b99a-2ee3-7673-9b7e-ebf18915d797",
+    "url": "https://v3b.fal.media/files/b/0ab82808/vWknIStWcERNGJ0oXod7-_output.mp4"
+  },
+  "clip4": {
+    "model": "fal-ai/kling-video/v3/pro/image-to-video",
+    "id": "01a2b99a-2f5d-76d2-8c5c-39f94dd7efc9",
+    "url": "https://v3b.fal.media/files/b/0ab8280a/OL1eCDUZit4q015F3tr6R_output.mp4"
+  },
+  "clip5": {
+    "model": "fal-ai/kling-video/v3/pro/image-to-video",
+    "id": "01a2b99a-2fd6-7251-aacc-025bd9d18dc3",
+    "url": "https://v3b.fal.media/files/b/0ab82827/L0WNqNLvm6dr5hLcX_prk_WzVChUqj.mp4"
+  },
+  "clip6": {
+    "model": "fal-ai/kling-video/v3/pro/image-to-video",
+    "id": "01a2b99a-304e-70d0-94eb-8cc4fa050d9d",
+    "url": "https://v3b.fal.media/files/b/0ab82807/qNn7SIAKonS3k_IB2sqjw_output.mp4"
+  },
+  "clip7": {
+    "model": "fal-ai/kling-video/v3/pro/image-to-video",
+    "id": "01a2b99a-30c7-7391-adee-637936e6a8d9",
+    "url": "https://v3b.fal.media/files/b/0ab82808/WjWdW80xleWz3wwI6SzZM_output.mp4"
+  }
+}

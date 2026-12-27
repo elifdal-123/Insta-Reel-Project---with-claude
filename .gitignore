@@ -4,7 +4,9 @@
 .venv/
 __pycache__/
 .pytest_cache/
-work/
+# keep only the record of paid clips, so they are never paid for twice
+work/*/*
+!work/*/paid.json
 output/
 models/
 daily.log

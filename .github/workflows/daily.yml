@@ -63,10 +63,10 @@ jobs:
       - name: Save the ledger
         if: always()
         run: |
-          if [ -n "$(git status --porcelain ledger.json)" ]; then
+          git add -A   # .env and the videos are ignored by .gitignore
+          if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add ledger.json
             git commit -qm "Update ledger"
             git pull -q --rebase && git push -q
           fi
