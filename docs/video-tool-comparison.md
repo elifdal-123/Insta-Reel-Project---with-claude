@@ -2,7 +2,7 @@
 
 Checked 27 December 2026.
 
-**Recommendation: Kling 3.0 Pro, used through fal.ai.** About $4.40 per 30-second Reel, or $130 to $135 a month before redone shots.
+**Recommendation: Kling 3.0 Pro, used through fal.ai.** About $3.70 to $4.03 per 30-second Reel, or $110 to $120 a month before redone shots. Cheaper options: [cost-research.md](cost-research.md).
 
 ## Comparison
 

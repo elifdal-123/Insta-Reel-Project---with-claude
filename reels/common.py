@@ -65,7 +65,7 @@ def write_json(path, data):
 def read_ledger():
     """List of {recipe, status, made, cost, video_url, ...}.
 
-    status: draft -> approved -> publishing -> published
+    status: stills (pictures await approval) -> draft -> approved -> publishing -> published
     """
     return json.loads(LEDGER.read_text("utf-8")) if LEDGER.exists() else []
 

@@ -9,12 +9,12 @@ on:
       action:
         description: What to do
         type: choice
-        options: [daily, approve, redo, publish, status]
+        options: [daily, approve, redo, redo-clips, publish, status]
         default: daily
       recipe:
-        description: Recipe name (for approve and redo)
+        description: Recipe name (for approve and the redos)
       shots:
-        description: Shots to make again, e.g. 3,5 (for redo)
+        description: Shots to make again, e.g. 3,5 (for the redos)
 permissions:
   contents: write
 concurrency:
@@ -58,6 +58,7 @@ jobs:
           case "$ACTION" in
             approve) python -u -m reels approve "$RECIPE" ;;
             redo) python -u -m reels make "$RECIPE" --redo "$SHOTS" ;;
+            redo-clips) python -u -m reels make "$RECIPE" --redo-clips "$SHOTS" ;;
             *) python -u -m reels "$ACTION" ;;
           esac
       - name: Save the ledger

@@ -78,11 +78,11 @@ def fal(cfg, tmp_path, monkeypatch):
 def test_paid_requests_happen_once_and_redo_only_repeats_named_shots(fal):
     r, lengths = recipes.load()[0], [4.4] * 7
     cost = fal.missing_cost(lengths)
-    assert cost == pytest.approx(7 * 0.08 + 7 * 5 * 0.112)
+    assert cost == pytest.approx(7 * 0.08 + 7 * 4 * 0.112)
     fal.clips(r, lengths)
     assert len(fal.fal.sent) == 14 and fal.jobs["spent"] == pytest.approx(cost)
     assert fal.fal.sent[3][1]["image_urls"] == ["https://x/r1", "https://x/r3"]
-    assert fal.fal.sent[7][1]["duration"] == "5"
+    assert fal.fal.sent[7][1]["duration"] == "4"
     fal.clips(r, lengths)
     assert len(fal.fal.sent) == 14
     assert fal.complete()
@@ -90,6 +90,13 @@ def test_paid_requests_happen_once_and_redo_only_repeats_named_shots(fal):
     assert not fal.complete()
     fal.clips(r, lengths)
     assert len(fal.fal.sent) == 16
+    fal.forget([3], stills=False)
+    fal.clips(r, lengths, "kling-2.6-pro")
+    model, args = fal.fal.sent[-1]
+    assert len(fal.fal.sent) == 17 and "v2.6" in model
+    assert args["duration"] == "5" and "cfg_scale" not in args and args["generate_audio"] is False
+    with pytest.raises(common.Stop, match="Unknown"):
+        fal.clips(r, lengths, "nope")
 
 
 def test_failed_clip_resumes_without_repaying_the_rest(fal):
@@ -99,6 +106,35 @@ def test_failed_clip_resumes_without_repaying_the_rest(fal):
         fal.clips(r, lengths)
     fal.clips(r, lengths)
     assert len(fal.fal.sent) == 15
+
+
+def test_clips_wait_until_the_pictures_are_approved(fal, cfg, monkeypatch, tmp_path):
+    ledger = []
+    monkeypatch.setattr(cli, "read_ledger", lambda: list(ledger))
+    monkeypatch.setattr(cli, "write_ledger", lambda e: ledger.__setitem__(slice(None), e))
+    monkeypatch.setattr(cli, "OUTPUT", tmp_path / "out")
+    monkeypatch.setattr(cli.video, "Fal", lambda *a: fal)
+    monkeypatch.setattr(cli.video, "stills_sheet", lambda *a: None)
+    monkeypatch.setattr(cli.voice, "speak", lambda *a: [(None, 3.8)] * 7)
+    for f in ("render", "contact_sheet"):
+        monkeypatch.setattr(cli.render, f, lambda *a: None)
+    monkeypatch.setattr(cli.render, "check", lambda *a: 30.0)
+    (tmp_path / "out" / "ethiopia-misir-wat").mkdir(parents=True)
+    fal.host = lambda path: f"https://h/{path.name}"
+    models = lambda: ["clip" if "kling" in m else "still" for m, _ in fal.fal.sent]
+
+    cli.make(cfg)
+    assert ledger[0]["status"] == "stills" and models() == ["still"] * 7
+    cli.approve(cfg, "ethiopia-misir-wat")
+    assert ledger[0]["status"] == "draft" and models().count("clip") == 7
+    with pytest.raises(common.Stop, match="already made"):
+        cli.make(cfg, "ethiopia-misir-wat")
+    cli.make(cfg, "ethiopia-misir-wat", redo_clips=[2])
+    assert ledger[0]["status"] == "draft" and models().count("still") == 7
+    cli.make(cfg, "ethiopia-misir-wat", redo=[4])
+    assert ledger[0]["status"] == "stills" and models().count("clip") == 8
+    cli.approve(cfg, "ethiopia-misir-wat")
+    assert ledger[0]["status"] == "draft" and models().count("clip") == 9
 
 
 def test_budget_blocks_before_spending(fal, cfg, monkeypatch):

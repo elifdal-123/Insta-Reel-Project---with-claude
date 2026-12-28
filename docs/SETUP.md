@@ -33,10 +33,22 @@ This makes a free test video in the `output` folder. No account needed.
 python -m reels make
 ```
 
-Watch the video. Look hard at hands, knives and whether the food changes between shots. To make bad shots again, for example 3 and 5:
+This first draws the 7 pictures (about $0.56) and stops. Open the link it prints and look for mistakes. To redraw pictures, for example 3 and 5:
 
 ```bash
-python -m reels make ethiopia-misir-wat --redo 3,5
+python -m reels make NAME --redo 3,5
+```
+
+When the pictures are right, buy the clips (about $3.30):
+
+```bash
+python -m reels approve NAME
+```
+
+Watch the video. Look hard at hands, knives and whether the food changes between shots. If only the movement is wrong, keep the picture and make a new clip:
+
+```bash
+python -m reels make NAME --redo-clips 3
 ```
 
 Only continue when you are happy with the quality.
@@ -83,7 +95,7 @@ This keeps a copy of the keys in GitHub's encrypted secrets. The run writes them
 3. Under **Variables**, add `IG_TOKEN_DATE`, then `REELS_ENABLED` with the value `true`. This is the on switch.
 4. If you already made Reels on your computer, upload your `ledger.json` to the repository so they are not made or posted again.
 
-It runs daily at 15:17 UTC; GitHub can start late. To approve: **Actions > Daily Reel**, open the latest run, watch the video link, then **Run workflow > approve** with the recipe name. Change the time in `.github/workflows/daily.yml`.
+It runs daily at 15:17 UTC; GitHub can start late. Each Reel needs two approvals: first the pictures (this buys the clips), then the finished video. To approve: **Actions > Daily Reel**, open the latest run, open its link, then **Run workflow > approve** with the recipe name. Change the time in `.github/workflows/daily.yml`.
 
 The repository is currently **public**. Keys stay hidden, but anyone can see the recipes, run logs and links to unposted videos. To change that: **Settings > General > Change visibility**.
 

@@ -1,6 +1,7 @@
 page:
   timezone: Europe/Berlin        # decides what counts as "today"
   require_approval: true         # true = nothing is posted until you approve the finished video
+  approve_stills: true           # true = you check the 7 cheap pictures before the clips are bought
   buffer: 2                      # how many finished Reels to keep waiting
   hashtags: [internationalrecipes, aicooking, aigenerated]   # plus two per recipe
 
@@ -30,12 +31,24 @@ voice:
 video:
   still_model: fal-ai/nano-banana-2            # draws the first still
   still_edit_model: fal-ai/nano-banana-2/edit  # draws the others, using earlier stills as reference
-  clip_model: fal-ai/kling-video/v3/pro/image-to-video
+  clip_model: kling-3.0-pro      # one of the names under clip_models
+  max_slowdown: 1.10             # play clips up to 10 % slower instead of buying another second
   native_audio: false            # true adds kitchen sounds from the video tool (costs more)
   # USD, from fal.ai's pages in December 2026. Check them before you top up.
   price_still: 0.08
-  price_second: 0.112
-  price_second_with_audio: 0.168
+  clip_models:
+    kling-3.0-pro:
+      endpoint: fal-ai/kling-video/v3/pro/image-to-video
+      seconds: [3, 4, 5, 6, 7, 8, 9, 10]     # lengths the tool sells
+      price_second: 0.112
+      price_second_with_audio: 0.168
+      extra: {cfg_scale: 0.5}
+    kling-2.6-pro:               # cheaper; not yet tested on our cooking shots
+      endpoint: fal-ai/kling-video/v2.6/pro/image-to-video
+      seconds: [5, 10]
+      price_second: 0.07
+      price_second_with_audio: 0.14
+      extra: {}
 
 budget:                          # USD; the pipeline refuses to spend above these
   max_per_reel: 7.00

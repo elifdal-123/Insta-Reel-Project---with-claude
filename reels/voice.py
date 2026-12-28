@@ -56,11 +56,13 @@ def speak(recipe, cfg, folder):
 def shot_lengths(voices, cfg):
     """Seconds for each shot: long enough for its line, and 30-45 s in total."""
     lengths = [max(3.2, seconds + 0.6) for _, seconds in voices]
-    lengths[-1] += 1.0  # let the finished plate linger
+    lengths[-1] += 0.8  # let the finished plate linger
     low, high = cfg["length"]["min"] + 0.5, cfg["length"]["max"]
     if sum(lengths) < low:
-        extra = (low - sum(lengths)) / len(lengths)
-        lengths = [x + extra for x in lengths]
+        # lengthen the shortest shots first: even pacing, and fewer long clips to buy
+        level = next(v for v in (3 + i / 100 for i in range(300))
+                     if sum(max(x, v) for x in lengths) >= low)
+        lengths = [max(x, level) for x in lengths]
     if sum(lengths) > high:
         raise Stop(f"The narration needs {sum(lengths):.0f} s; the limit is {high} s. Shorten the 'say' lines.")
     return [round(x * 30) / 30 for x in lengths]  # whole frames at 30 fps

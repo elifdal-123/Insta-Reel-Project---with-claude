@@ -71,21 +71,25 @@ def probe(path):
     return json.loads(run("ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", path))
 
 
-def render(recipe, visuals, voices, lengths, folder, out):
+def render(recipe, visuals, voices, lengths, folder, out, max_slowdown=1.0):
     (folder / "captions.ass").write_text(subtitles(recipe, voices, lengths), "utf-8")
     inputs, graph, n = [], [], len(visuals)
     native = visuals[0].suffix == ".mp4" and all(
         any(s["codec_type"] == "audio" for s in probe(v)["streams"]) for v in visuals)
     for i, (path, length) in enumerate(zip(visuals, lengths)):
+        slow = 1.0
         if path.suffix == ".png":
             inputs += ["-loop", "1", "-framerate", "30"]
+        else:  # stretch a clip that is slightly short; beyond that its last frame is held
+            seconds = float(next(s for s in probe(path)["streams"] if s["codec_type"] == "video")["duration"])
+            slow = min(max(length / seconds, 1.0), max_slowdown)
         inputs += ["-i", path]
         graph.append(
-            f"[{i}:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,"
+            f"[{i}:v]setpts={slow:.5f}*PTS,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,"
             f"tpad=stop_mode=clone:stop_duration=2,trim=duration={length:.4f},setpts=PTS-STARTPTS,"
             f"setsar=1,format=yuv420p[v{i}]")
         graph.append(
-            f"[{i}:a]aresample=48000,aformat=channel_layouts=mono,apad,atrim=duration={length:.4f},"
+            f"[{i}:a]atempo={1 / slow:.5f},aresample=48000,aformat=channel_layouts=mono,apad,atrim=duration={length:.4f},"
             f"asetpts=PTS-STARTPTS[n{i}]" if native else
             f"anullsrc=r=48000:cl=mono,atrim=duration={length:.4f}[n{i}]")
     for i, ((path, _), length) in enumerate(zip(voices, lengths)):
