@@ -1,0 +1,13 @@
+{
+  "spent": 0.7,
+  "clip5": {
+    "model": "fal-ai/kling-video/v2.6/pro/image-to-video",
+    "id": "01a2bee5-36fb-7362-8ec2-885522ed15b2",
+    "url": "https://v3b.fal.media/files/b/0ab84abc/gqzd3mfeR7qdSPBsOk6sd_output.mp4"
+  },
+  "clip3": {
+    "model": "fal-ai/kling-video/v2.6/pro/image-to-video",
+    "id": "01a2bee7-a868-7773-8912-45c1d48fc57b",
+    "url": "https://v3b.fal.media/files/b/0ab84ace/JOP9qzEVvM4RnpRLHU_r4_output.mp4"
+  }
+}

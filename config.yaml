@@ -31,19 +31,19 @@ voice:
 video:
   still_model: fal-ai/nano-banana-2            # draws the first still
   still_edit_model: fal-ai/nano-banana-2/edit  # draws the others, using earlier stills as reference
-  clip_model: kling-3.0-pro      # one of the names under clip_models
+  clip_model: kling-2.6-pro      # one of the names under clip_models
   max_slowdown: 1.10             # play clips up to 10 % slower instead of buying another second
   native_audio: false            # true adds kitchen sounds from the video tool (costs more)
   # USD, from fal.ai's pages in December 2026. Check them before you top up.
   price_still: 0.08
   clip_models:
-    kling-3.0-pro:
+    kling-3.0-pro:               # for shots that 2.6 gets wrong: --redo-clips 3 --model kling-3.0-pro
       endpoint: fal-ai/kling-video/v3/pro/image-to-video
       seconds: [3, 4, 5, 6, 7, 8, 9, 10]     # lengths the tool sells
       price_second: 0.112
       price_second_with_audio: 0.168
       extra: {cfg_scale: 0.5}
-    kling-2.6-pro:               # cheaper; not yet tested on our cooking shots
+    kling-2.6-pro:               # cheaper; passed our pouring and stirring test
       endpoint: fal-ai/kling-video/v2.6/pro/image-to-video
       seconds: [5, 10]
       price_second: 0.07

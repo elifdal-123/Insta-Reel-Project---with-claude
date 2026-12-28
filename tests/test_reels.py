@@ -12,7 +12,9 @@ def cfg(tmp_path, monkeypatch):
     monkeypatch.setattr(common, "ENV_FILE", tmp_path / ".env")
     for name in ("FAL_KEY", "IG_USER_ID", "IG_ACCESS_TOKEN", "IG_TOKEN_DATE"):
         monkeypatch.delenv(name, raising=False)
-    return common.config()
+    c = common.config()
+    c["video"]["clip_model"] = "kling-3.0-pro"
+    return c
 
 
 def test_library():

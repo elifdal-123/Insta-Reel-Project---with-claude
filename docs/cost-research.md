@@ -4,7 +4,9 @@ Research from 28 December 2026: ten parallel searches over GitHub, Hacker News, 
 
 **Already built in:** picture approval before clips are bought, redoing only a clip (`--redo-clips`), a video model you can switch in `config.yaml`, and buying fewer seconds (clips play at most 10 % slower). The one-redo-per-shot limit was not added; the $7 cap per Reel covers it.
 
-**Result:** $3.70 to $4.03 per clean Reel instead of about $4.40. Kling 2.6 Pro would make it $3.01, but is off until a paid test on our own hand shots.
+**Result:** about $3.01 per clean Reel instead of $4.40, with Kling 2.6 Pro. Staying on Kling 3.0 Pro would cost $3.70 to $4.03.
+
+**Our test (28 December 2026, $0.70):** Kling 2.6 Pro and 3.0 Pro made the same two shots from the same stills, a hand pouring lentils and a hand stirring onions. In sampled frames, 2.6 kept hands, bowl and pot intact and had the same resolution (1076x1924). The spoon's colour and grain shifted a little, as with 3.0. Two clips are a small sample.
 
 The figures below were worked out before these changes.
 

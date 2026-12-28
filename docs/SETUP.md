@@ -39,7 +39,7 @@ This first draws the 7 pictures (about $0.56) and stops. Open the link it prints
 python -m reels make NAME --redo 3,5
 ```
 
-When the pictures are right, buy the clips (about $3.30):
+When the pictures are right, buy the clips (about $2.45):
 
 ```bash
 python -m reels approve NAME
